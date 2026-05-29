@@ -1,0 +1,17 @@
+{
+  "name": "rockfest",
+  "version": "1.0.0",
+  "description": "Simple project to learn Tailwind 4",
+  "license": "ISC",
+  "author": "Glyn Davies",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "tw:build": "npx @tailwindcss/cli -i ./src/input.css -o ./dist/output.css --watch",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.0",
+    "tailwindcss": "^4.3.0"
+  }
+}
